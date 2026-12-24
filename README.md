@@ -11,8 +11,8 @@ from summer 2027.
 ### [greenhouse-person-detection](https://github.com/sirSchrodinger/greenhouse-person-detection)
 
 Six cameras in a greenhouse, a small PC on site, and an alert on the phone when someone walks in. The detector is a
-D-FINE-M student trained on frames a larger model labelled. On 2,918 frames I labelled by hand, the September model
-flagged 94% of the frames with a person in them; stock YOLO11s flagged 50% at the same false-alarm rate. The repo has
+D-FINE-M student trained on frames a larger model labelled. On 2,490 frames I labelled by hand, the September model
+flagged 92% of the frames with a person in them; stock YOLO11s flagged 54% at the same false-alarm rate. The repo has
 the training pipeline, the evaluation tools and the parts of the live service that don't depend on my cameras.
 
 ### [football-detection-from-scratch](https://github.com/sirSchrodinger/football-detection-from-scratch)
